@@ -1,0 +1,63 @@
+.team-card {
+  background: white;
+  border-radius: 15px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 30px rgba(0, 110, 255, 0.1);
+  transition: all 0.3s ease;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 110, 255, 0.15);
+}
+
+.team-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #00a8ff, #00ffaa);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto 25px;
+  box-shadow: 0 5px 20px rgba(0, 168, 255, 0.3);
+}
+
+.team-card h2 {
+  font-size: 1.8rem;
+  color: #0a2540;
+  margin-bottom: 20px;
+  font-family: 'Bell MT', serif;
+}
+
+.team-card p {
+  color: #425466;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.team-btn {
+  background: linear-gradient(45deg, #00a8ff, #00ffaa);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.team-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 168, 255, 0.3);
+}

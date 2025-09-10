@@ -1,0 +1,25 @@
+/* In your app.css */
+body {
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+  padding-top: 100px; /* For fixed header */
+  min-height: 100vh; /* Changed from 200vh to 100vh */
+  display: flex;
+  flex-direction: column;
+  position: relative; /* Added for proper footer positioning */
+}
+
+main {
+  flex: 1;
+  padding-bottom: 80px; /* Add space for footer */
+}
+
+:root {
+  --main-font: "Libre Baskerville", serif;
+}
+
+/* Footer CSS - should be placed after body styles */
+
+
+/* Remove any bottom: -450px or similar positioning properties */

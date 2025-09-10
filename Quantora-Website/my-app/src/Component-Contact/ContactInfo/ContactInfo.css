@@ -1,0 +1,55 @@
+.contact-info-container {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 110, 255, 0.1);
+}
+
+.contact-info-container h2 {
+  font-size: 2rem;
+  color: #0a2540;
+  margin-bottom: 30px;
+  font-family: 'Bell MT', serif;
+  position: relative;
+}
+
+.contact-info-container h2:after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #00a8ff, #00ffaa);
+}
+
+.info-item {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+  align-items: flex-start;
+}
+
+.info-icon {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, rgba(0,168,255,0.1), rgba(0,255,170,0.1));
+  color: #00a8ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.info-content h3 {
+  font-size: 1.2rem;
+  color: #0a2540;
+  margin-bottom: 5px;
+}
+
+.info-content p {
+  color: #425466;
+  line-height: 1.6;
+}

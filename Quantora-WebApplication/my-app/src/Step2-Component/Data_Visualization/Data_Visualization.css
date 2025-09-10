@@ -1,0 +1,110 @@
+.section-right {
+    flex: 1;
+    padding: 24px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #f0f0f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-right:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+}
+
+.section-right h3 {
+    color: #111827;
+    margin-bottom: 24px;
+    font-size: 2.4rem;
+    font-weight: 650;
+    text-align: center;
+    font-family: 'Inter var', sans-serif;
+    letter-spacing: -0.01em;
+}
+
+.section-content {
+    padding: 20px;
+}
+
+
+.viz-section {
+    margin-bottom: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.viz-section:hover {
+    border-color: #4f46e5;
+    box-shadow: 0 2px 8px rgba(79, 70, 229, 0.1);
+}
+
+.viz-header {
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: #f9fafb;
+    cursor: pointer;
+    font-weight: 500;
+    color: #111827;
+    transition: background-color 0.3s;
+}
+
+.viz-header:hover {
+    background: #f3f4f6;
+}
+
+.arrow {
+    font-size: 12px;
+    transition: transform 0.3s;
+}
+
+.arrow.down {
+    transform: rotate(90deg);
+}
+
+.viz-items {
+    background: white;
+    padding: 16px 20px;
+}
+
+.viz-item {
+    padding: 12px 0;
+    color: #4b5563;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #f3f4f6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.viz-item:last-child {
+    border-bottom: none;
+}
+
+.select-btn {
+    background: #f0f0f0;
+    border: 2px solid #ddd;
+    color: #333;
+    padding: 6px 12px;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.select-btn:hover {
+    background: #e0e0e0;
+    border-color: #4CAF50;
+}
+
+.select-btn.selected {
+    background: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+}

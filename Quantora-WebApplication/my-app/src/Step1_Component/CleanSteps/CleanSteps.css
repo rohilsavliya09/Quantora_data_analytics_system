@@ -1,0 +1,188 @@
+.clean-steps-container {
+  margin-top: 20px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.step {
+  margin: 20px 0;
+  position: relative;
+}
+
+.step-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px 20px;
+  border-radius: 14px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.step-content:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+.step-content span {
+  flex: 1;
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.step-content button {
+  margin-left: 10px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 90px;
+  text-align: center;
+}
+
+.execute-btn {
+  background-color: #00c6ff;
+  box-shadow: 0 4px 14px rgba(0, 198, 255, 0.4);
+}
+
+.execute-btn:hover {
+  transform: scale(1.05);
+  background-color: #0076b5;
+  box-shadow: 0 6px 18px rgba(0, 198, 255, 0.6);
+}
+
+.execute-btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.view-btn {
+  background-color: #28a745 !important;
+  box-shadow: 0 4px 14px rgba(40, 167, 69, 0.4) !important;
+  display: inline-block;
+}
+
+.view-btn:hover {
+  background-color: #218838 !important;
+}
+
+.view-btn.active {
+  background-color: #218838 !important;
+  box-shadow: 0 2px 8px rgba(40, 167, 69, 0.6) !important;
+  transform: translateY(1px);
+}
+
+.output-header {
+  padding: 8px 0;
+  color: #28a745;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(40, 167, 69, 0.3);
+  margin-bottom: 10px;
+}
+
+.code-output {
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.8);
+  background: rgba(0, 0, 0, 0.3);
+  padding: 12px;
+  border-radius: 6px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.note {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Buttons below steps */
+.btn-position {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.blue-green-btn {
+  background-color: #0066ff;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+  font-weight: 600;
+}
+
+.blue-green-btn:hover {
+  background-color: #00c853;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.blue-green-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.btn-icon {
+  transition: transform 0.3s ease;
+}
+
+.blue-green-btn:hover .btn-icon {
+  transform: translateX(3px);
+}
+
+.blue-green-btn::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.5);
+  opacity: 0;
+  border-radius: 100%;
+  transform: scale(1, 1) translate(-50%);
+  transform-origin: 50% 50%;
+}
+
+.blue-green-btn:focus:not(:active)::after {
+  animation: ripple 0.6s ease-out;
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(0, 0);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(20, 20);
+    opacity: 0;
+  }
+}

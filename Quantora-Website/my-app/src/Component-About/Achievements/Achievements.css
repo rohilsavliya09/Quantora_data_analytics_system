@@ -1,0 +1,159 @@
+/* Achievements.css */
+.achievements-card {
+  background: white;
+  border-radius: 20px;
+  padding: 50px 40px;
+  box-shadow: 0 15px 40px rgba(0, 110, 255, 0.08);
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.4);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 168, 255, 0.15);
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.achievements-card:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #00a8ff, #00ffaa);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s ease;
+}
+
+.achievements-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 60px rgba(0, 110, 255, 0.15);
+}
+
+.achievements-card:hover:before {
+  transform: scaleX(1);
+}
+
+.achievements-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, rgba(0,168,255,0.1), rgba(0,255,170,0.1));
+  color: #00a8ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto 25px;
+  transition: all 0.6s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.achievements-card:hover .achievements-icon {
+  background: linear-gradient(135deg, #00a8ff, #00ffaa);
+  color: white;
+  transform: scale(1.1) rotate(10deg);
+  box-shadow: 0 10px 25px rgba(0, 168, 255, 0.3);
+}
+
+.achievements-card h2 {
+  font-size: 2rem;
+  color: #0a2540;
+  margin-bottom: 30px;
+  font-family: 'Bell MT', serif;
+  position: relative;
+  display: inline-block;
+}
+
+.achievements-card h2:after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, #00a8ff, #00ffaa);
+  transition: all 0.4s ease;
+}
+
+.achievements-card:hover h2:after {
+  width: 120px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 2.5rem;
+  color: #00a8ff;
+  margin-bottom: 10px;
+  font-weight: 700;
+  position: relative;
+}
+
+.stat h3:after {
+  content: '+';
+  position: absolute;
+  right: -20px;
+  top: 5px;
+  font-size: 1.5rem;
+  color: #00ffaa;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.4s ease;
+}
+
+.achievements-card:hover .stat h3:after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.stat p {
+  color: #425466;
+  font-size: 1.1rem;
+  position: relative;
+  display: inline-block;
+}
+
+.stat p:after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #00a8ff, #00ffaa);
+  transition: all 0.4s ease;
+}
+
+.achievements-card:hover .stat p:after {
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .achievements-card {
+    padding: 40px 30px;
+  }
+  
+  .stats {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .stat h3 {
+    font-size: 2.2rem;
+  }
+}

@@ -1,0 +1,256 @@
+/* ----------- Analytics Dashboard CSS ----------- */
+.metrics-dashboard {
+  max-width: 100%;
+  margin: 0 auto;
+  position: relative;               /* Keeps it positioned for children */
+  box-sizing: border-box;
+  padding-bottom: 60px;           
+  padding-left: 20px;
+  padding-right: 20px;
+  height: auto;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;               /* For pseudo-elements and layering */
+}
+
+.dashboard-title {
+  font-size: 3rem;
+  color: #0a2540;
+  margin-bottom: 20px;
+  font-family: 'Bell MT', serif;
+  position: relative;               /* For underline animation */
+  display: inline-block;
+}
+
+.dashboard-title:after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #00a8ff, #00ffaa);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 1s ease;
+}
+
+.metrics-dashboard:hover .dashboard-title:after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.dashboard-subtitle {
+  color: #425466;
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  margin-bottom: 100px;             /* Added spacing below subtitle */
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-top: 60px;
+  width: 100%;
+  margin-bottom: 100px;             /* Added spacing below grid */
+}
+
+.metric-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 25px;
+  box-shadow: 0 15px 40px rgba(0, 110, 255, 0.08);
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.4);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 168, 255, 0.15);
+  text-align: center;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  margin-bottom: 100px;             /* Spacing below each card */
+}
+
+.metric-card:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #00a8ff, #00ffaa);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 60px rgba(0, 110, 255, 0.15);
+}
+
+.metric-card:hover:before {
+  transform: scaleX(1);
+}
+
+.metric-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, rgba(0,168,255,0.1), rgba(0,255,170,0.1));
+  color: #00a8ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  margin: 0 auto 20px;
+  transition: all 0.6s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.metric-card:hover .metric-icon {
+  background: linear-gradient(135deg, #00a8ff, #00ffaa);
+  color: white;
+  transform: scale(1.1) rotate(10deg);
+  box-shadow: 0 10px 25px rgba(0, 168, 255, 0.3);
+}
+
+.metric-value {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #0a2540;
+  margin-bottom: 10px;
+  font-family: 'Bell MT', serif;
+  position: relative;
+  display: inline-block;
+}
+
+.metric-value:after {
+  content: '+';
+  position: absolute;
+  right: -20px;
+  top: 10px;
+  font-size: 1.8rem;
+  color: #00ffaa;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.4s ease;
+}
+
+.metric-card:hover .metric-value:after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.metric-label {
+  color: #425466;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.metric-label:after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 2px;
+  background: linear-gradient(90deg, #00a8ff, #00ffaa);
+  transition: all 0.4s ease;
+}
+
+.metric-card:hover .metric-label:after {
+  width: 80px;
+}
+
+.metric-trend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #00a8ff;
+  font-weight: 600;
+  margin-top: 15px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.4s ease;
+}
+
+.metric-card:hover .metric-trend {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.satisfaction-meter {
+  width: 100%;
+  height: 8px;
+  background: rgba(0, 168, 255, 0.1);
+  border-radius: 4px;
+  margin: 20px auto;
+  overflow: hidden;
+  max-width: 250px;
+  position: relative;
+}
+
+.satisfaction-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00a8ff, #00ffaa);
+  width: 0;
+  border-radius: 4px;
+  transition: width 1.5s ease 0.3s;
+}
+
+.satisfaction-label {
+  font-size: 0.85rem;
+  color: #425466;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.satisfaction-label span {
+  color: #00a8ff;
+  font-weight: 600;
+}
+
+@media (max-width: 1200px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .metric-card {
+    padding: 35px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .metrics-dashboard {
+    padding: 60px 20px;
+    padding-bottom: 100px; /* Ensure bottom padding stays on smaller screens */
+  }
+  
+  .dashboard-title {
+    font-size: 2.2rem;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin: 40px auto 0;
+  }
+  
+  .metric-value {
+    font-size: 2.5rem;
+  }
+}
