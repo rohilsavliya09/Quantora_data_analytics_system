@@ -13,7 +13,7 @@ Quantora is a full-stack project with two parts:
 
 * Landing pages (Home, About, Services, Contact)
 * Membership plans & payments (Card + UPI)
-* Login / Register (JWT, MongoDB)
+* Login / Register ( MongoDB)
 * Contact & feedback forms
 * Coupon system with popup offers
 
@@ -40,34 +40,37 @@ Quantora is a full-stack project with two parts:
 
 ### Website
 
-```bash
+```Mongodb (Website backend)
 cd Quantora-Website
-npm install
+cd my-app
+cd src
+cd core-component
+cd Connect
+node Connect.jsx
 npm start
 ```
 
-Backend (Express):
 
-```bash
-cd server
-npm install
-node server.js
+
+```React (Website Frontend):
+cd Quantora-Website
+cd my-app
+set PORT=3000 && npm start
 ```
 
 ### WebApplication
 
-```bash
+```React (WebApplication Frontend)
 cd Quantora-WebApplication
-npm install
+cd my-app
+set PORT=3001 && npm start
 npm start
 ```
 
-Backend (Flask):
 
-```bash
-cd backend
-pip install -r requirements.txt
-flask run --port 5000
+```Flask (WebApplication Backend)
+cd Quantora-WebApplication
+python app.py
 ```
 
 ---
