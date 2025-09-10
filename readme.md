@@ -39,7 +39,7 @@ Quantora is a full-stack project with two parts:
 ## ⚡ Setup
 
 ### Website
-
+Mongodb (Website backend)
 ```Mongodb (Website backend)
 cd Quantora-Website
 cd my-app
@@ -51,7 +51,7 @@ npm start
 ```
 
 
-
+React (Website Frontend)
 ```React (Website Frontend):
 cd Quantora-Website
 cd my-app
@@ -59,7 +59,7 @@ set PORT=3000 && npm start
 ```
 
 ### WebApplication
-
+React (WebApplication Frontend)
 ```React (WebApplication Frontend)
 cd Quantora-WebApplication
 cd my-app
@@ -67,7 +67,7 @@ set PORT=3001 && npm start
 npm start
 ```
 
-
+Flask (WebApplication Backend)
 ```Flask (WebApplication Backend)
 cd Quantora-WebApplication
 python app.py
